@@ -368,8 +368,8 @@ This was a group project for the Distributed Systems course (HUA, 2025-2026).
 | Name | GitHub |
 |---|---|
 | Alexandra Ferrou | [@aferrou](https://github.com/aferrou) |
-| _Team member_ | _@username_ |
-| _Team member_ | _@username_ |
+| Cynthia Kapatsori | _@username_ |
+| Jhon Nanouris | _@username_ |
 
 ---
 
